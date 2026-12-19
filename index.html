@@ -550,6 +550,7 @@
         <a href="#team">Team</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
+        <a href="#join-team">Join Our Team</a>
         <button id="navActionBtn" class="btn btn-primary trigger-booking" data-service="General Consultation">Book Appointment</button>
       </div>
       <div class="portal-menu-wrap">
@@ -751,6 +752,40 @@
     </div>
   </section>
 
+  <section id="join-team" class="section-padding" style="background:#f6fbfc">
+    <div class="container">
+      <div style="max-width:760px;margin:0 auto">
+        <h2 class="section-title">Join the Khayal Sehat Team</h2>
+        <p style="text-align:center;color:#64748b;margin:-18px 0 28px">Healthcare professionals can submit an application. Our team will review your credentials and contact you by email if approved.</p>
+        <form id="staffApplicationForm" class="contact-form" style="background:#fff;padding:24px;border-radius:14px;box-shadow:0 8px 28px rgba(20,45,70,.07)">
+          <div class="form-grid">
+            <input name="name" type="text" placeholder="Full name" maxlength="100" autocomplete="name" required>
+            <input name="father_name" type="text" placeholder="Father name" maxlength="100" required>
+            <input name="email" type="email" placeholder="Email address (required for approval)" maxlength="254" autocomplete="email" required>
+            <input name="phone" type="tel" placeholder="Pakistani mobile: 03XXXXXXXXX" pattern="03[0-9]{9}" maxlength="11" inputmode="tel" required>
+            <input name="whatsapp" type="tel" placeholder="WhatsApp number (optional)" pattern="(03[0-9]{9}|\+923[0-9]{9})" maxlength="13" inputmode="tel">
+            <input name="dob" type="date" aria-label="Date of birth" required>
+            <select name="gender" required><option value="">Select gender</option><option>Male</option><option>Female</option><option>Other</option></select>
+            <input name="cnic" type="text" placeholder="CNIC (XXXXX-XXXXXXX-X)" maxlength="15" pattern="[0-9]{5}-[0-9]{7}-[0-9]{1}" required>
+            <select name="role" required><option value="">Select professional role</option><option>Surgical Technician</option><option>Registered Nurse (RN)</option><option>Physiotherapist</option><option>Phlebotomist</option><option>Medical Technician</option><option>Healthcare Assistant</option><option>Other</option></select>
+            <input name="qualification" type="text" placeholder="Qualification" maxlength="150" required>
+            <input name="institution" type="text" placeholder="Institute / College" maxlength="150" required>
+            <input name="experience" type="text" placeholder="Experience (e.g. 2 years)" maxlength="100" required>
+            <input name="license_no" type="text" placeholder="Professional licence / registration no. (if applicable)" maxlength="100">
+            <input name="shift" type="text" placeholder="Preferred shift" maxlength="100">
+            <input name="visit_pref" type="text" placeholder="Preferred work location / visit type" maxlength="120">
+            <textarea name="address" placeholder="Current address" maxlength="300" required></textarea>
+            <textarea name="skills" placeholder="Clinical skills and areas of experience" maxlength="1000" required></textarea>
+            <textarea name="cover_letter" placeholder="Brief introduction / cover letter" maxlength="1500"></textarea>
+          </div>
+          <input name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+          <button type="submit" class="btn btn-primary" id="staffApplicationSubmit">Submit Staff Application</button>
+          <p id="staffApplicationStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
   <footer>
     <div class="container">
       <p>© 2026 KhayalSehat. All Rights Reserved.</p>
@@ -836,6 +871,34 @@
   </div>
 
   <script>
+    const staffApplicationForm = document.getElementById('staffApplicationForm');
+    if (staffApplicationForm) {
+      staffApplicationForm.addEventListener('submit', async event => {
+        event.preventDefault();
+        const button = document.getElementById('staffApplicationSubmit');
+        const status = document.getElementById('staffApplicationStatus');
+        button.disabled = true;
+        status.textContent = 'Submitting your application securely…';
+        try {
+          const formData = new FormData(staffApplicationForm);
+          const payload = Object.fromEntries(formData.entries());
+          const response = await fetch(SUPABASE_URL + '/functions/v1/staff-application-public', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'apikey': SUPABASE_ANON_KEY },
+            body: JSON.stringify(payload)
+          });
+          const result = await response.json().catch(() => ({}));
+          if (!response.ok || !result.success) throw new Error(result.error || 'Application could not be submitted. Please try again.');
+          staffApplicationForm.reset();
+          status.textContent = 'Your application has been received. Our team will review it and contact you by email if approved.';
+        } catch (error) {
+          status.textContent = error.message || 'Application submission failed.';
+        } finally {
+          button.disabled = false;
+        }
+      });
+    }
+
     const portalMenuToggle = document.getElementById('portalMenuToggle');
     const portalMenu = document.getElementById('portalMenu');
     portalMenuToggle.addEventListener('click', () => {
