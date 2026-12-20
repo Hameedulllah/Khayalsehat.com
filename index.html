@@ -507,6 +507,33 @@
         font-size:30px;
       }
     }
+   
+    /* Khayal Sehat professional administration workspace */
+    #adminDashboard{display:none;position:fixed;inset:0;z-index:10050;margin:0!important;padding:0!important;width:100vw;height:100dvh;max-width:none;background:#f3f6fb;color:#172033;overflow:auto;text-align:left;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    #adminDashboard *{box-sizing:border-box}
+    .ks-admin-topbar{height:70px;background:#fff;border-bottom:1px solid #e5eaf2;display:flex;align-items:center;justify-content:space-between;padding:0 28px;position:sticky;top:0;z-index:3}
+    .ks-admin-brand{display:flex;align-items:center;gap:12px}.ks-admin-brand strong{display:block;font-size:16px;color:#10213a}.ks-admin-brand small{display:block;color:#8290a5;font-size:11px;margin-top:2px}
+    .ks-admin-mark{width:39px;height:39px;border-radius:12px;background:#e8f8fb;color:#07849a;display:grid;place-items:center;font-weight:800}
+    .ks-admin-top-actions{display:flex;align-items:center;gap:12px}.ks-admin-secure{font-size:11px;color:#14866d;background:#eaf8f3;border-radius:20px;padding:8px 11px}
+    .ks-admin-quiet,.ks-admin-logout{border:1px solid #dce4ef;background:#fff;color:#40516a;padding:9px 13px;border-radius:9px;font-size:12px;font-weight:700;cursor:pointer}.ks-admin-logout{background:#12243c;color:#fff;border-color:#12243c}
+    .ks-admin-layout{display:grid;grid-template-columns:245px minmax(0,1fr);min-height:calc(100dvh - 70px)}
+    .ks-admin-sidebar{background:#fff;border-right:1px solid #e5eaf2;padding:25px 16px;display:flex;flex-direction:column;gap:7px}
+    .ks-admin-side-label{font-size:10px;letter-spacing:1.3px;font-weight:800;color:#9aa6b7;padding:4px 12px 12px}
+    .ks-admin-nav{border:0;background:transparent;color:#68778d;border-radius:10px;padding:13px 12px;text-align:left;display:flex;align-items:center;gap:12px;font-size:17px;cursor:pointer;width:100%}
+    .ks-admin-nav span{font-size:13px;font-weight:650;flex:1}.ks-admin-nav b{font-size:10px;background:#edf2f8;color:#61728a;padding:3px 7px;border-radius:12px}.ks-admin-nav.active{background:#eaf7fa;color:#07849a}.ks-admin-nav.active span{color:#087f91}
+    .ks-admin-sidebar-note{margin-top:auto;background:#f4f8fb;border:1px solid #e8eef4;padding:14px;border-radius:12px}.ks-admin-sidebar-note strong{font-size:12px}.ks-admin-sidebar-note p{font-size:11px;line-height:1.55;color:#718096;margin:7px 0 0}
+    .ks-admin-main{padding:30px 34px;min-width:0}.ks-admin-heading{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:23px}.ks-admin-eyebrow{font-size:10px;letter-spacing:1.4px;color:#07849a;font-weight:800;margin:0 0 7px}.ks-admin-heading h2{font-size:27px;line-height:1.2;color:#14253d;margin:0}.ks-admin-heading p:last-child{font-size:12px;color:#8290a5;margin:7px 0 0}
+    .ks-admin-live{font-size:11px;color:#16866c;background:#eaf8f3;border-radius:20px;padding:8px 11px;white-space:nowrap}.ks-admin-live i{display:inline-block;width:6px;height:6px;border-radius:50%;background:#1aa67d;margin-right:5px}
+    .ks-admin-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:24px}.ks-admin-stat{background:#fff;border:1px solid #e8edf4;border-radius:14px;padding:17px 18px;box-shadow:0 4px 14px rgba(28,48,76,.035)}.ks-admin-stat small{font-size:11px;color:#8290a5;font-weight:650}.ks-admin-stat strong{display:block;font-size:27px;color:#172b46;margin-top:8px}.ks-admin-stat em{font-size:10px;color:#07849a;font-style:normal}
+    .ks-admin-panel{background:#fff;border:1px solid #e6ecf3;border-radius:14px;padding:20px;margin-bottom:16px;box-shadow:0 4px 14px rgba(28,48,76,.03)}.ks-admin-panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}.ks-admin-panel h3{font-size:15px;margin:0;color:#1a2c45}.ks-admin-muted{font-size:12px;color:#8491a4}
+    .ks-admin-list{display:grid;gap:12px}.ks-admin-record{border:1px solid #e9eef4;border-radius:12px;padding:15px;display:grid;gap:10px}.ks-admin-record-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.ks-admin-record strong{font-size:14px;color:#20324b}.ks-admin-meta{font-size:11px;color:#8491a4;line-height:1.6;margin-top:4px}.ks-admin-details{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;background:#f7f9fc;padding:12px;border-radius:9px}.ks-admin-detail small{display:block;font-size:10px;color:#8a97a9;margin-bottom:3px}.ks-admin-detail span{font-size:12px;color:#35465e;overflow-wrap:anywhere}.ks-admin-actions{display:flex;flex-wrap:wrap;gap:8px}
+    .ks-admin-btn{border:1px solid #dbe4ee;background:#fff;color:#40536d;padding:8px 11px;border-radius:8px;font-size:11px;font-weight:750;cursor:pointer}.ks-admin-btn.primary{background:#087f91;color:#fff;border-color:#087f91}.ks-admin-btn.danger{color:#b54747;border-color:#f0d8d8}.ks-admin-btn:disabled{opacity:.45;cursor:not-allowed}
+    .ks-admin-status{display:inline-block;padding:5px 9px;border-radius:20px;font-size:10px;font-weight:800;text-transform:capitalize;background:#edf2f8;color:#66758a;white-space:nowrap}.ks-admin-status.pending{background:#fff5df;color:#9b6a13}.ks-admin-status.approved,.ks-admin-status.confirmed,.ks-admin-status.active{background:#e8f7f0;color:#187b5d}.ks-admin-status.rejected,.ks-admin-status.cancelled{background:#fff0f0;color:#ae4848}.ks-admin-status.completed{background:#eaf1ff;color:#3d66ad}
+    .ks-admin-toolbar{display:flex;align-items:center;gap:10px;margin-bottom:14px}.ks-admin-search{width:min(360px,100%);padding:11px 13px;border:1px solid #dce5ef;border-radius:9px;font-size:12px;outline:none}.ks-admin-search:focus{border-color:#0b91a4}.ks-admin-empty{padding:30px;text-align:center;color:#8491a4;font-size:13px;background:#f8fafc;border-radius:10px}
+    .ks-admin-error{background:#fff4f2;color:#a13f36;border:1px solid #f5d9d4;border-radius:10px;padding:12px;font-size:12px;margin-bottom:14px}
+    @media(max-width:900px){.ks-admin-layout{grid-template-columns:195px minmax(0,1fr)}.ks-admin-main{padding:24px 20px}.ks-admin-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ks-admin-details{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:620px){.ks-admin-topbar{height:auto;min-height:64px;padding:11px 14px;gap:8px}.ks-admin-secure{display:none}.ks-admin-top-actions{gap:6px}.ks-admin-quiet,.ks-admin-logout{padding:8px 9px;font-size:10px}.ks-admin-layout{display:block}.ks-admin-sidebar{position:sticky;top:64px;z-index:2;border-right:0;border-bottom:1px solid #e5eaf2;padding:8px;display:flex;flex-direction:row;overflow-x:auto;gap:5px}.ks-admin-side-label,.ks-admin-sidebar-note{display:none}.ks-admin-nav{white-space:nowrap;width:auto;flex:0 0 auto;padding:10px;font-size:14px}.ks-admin-nav span{font-size:11px}.ks-admin-nav b{display:none}.ks-admin-main{padding:20px 13px}.ks-admin-heading h2{font-size:22px}.ks-admin-stats{gap:8px}.ks-admin-stat{padding:13px}.ks-admin-stat strong{font-size:22px}.ks-admin-details{grid-template-columns:1fr 1fr}.ks-admin-record-top{align-items:flex-start}}
+
   </style>
 </head>
 
@@ -523,6 +550,7 @@
         <a href="#team">Team</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
+        <a href="#join-team">Join Our Team</a>
         <button id="navActionBtn" class="btn btn-primary trigger-booking" data-service="General Consultation">Book Appointment</button>
       </div>
       <div class="portal-menu-wrap">
@@ -724,6 +752,40 @@
     </div>
   </section>
 
+  <section id="join-team" class="section-padding" style="background:#f6fbfc">
+    <div class="container">
+      <div style="max-width:760px;margin:0 auto">
+        <h2 class="section-title">Join the Khayal Sehat Team</h2>
+        <p style="text-align:center;color:#64748b;margin:-18px 0 28px">Healthcare professionals can submit an application. Our team will review your credentials and contact you by email if approved.</p>
+        <form id="staffApplicationForm" class="contact-form" style="background:#fff;padding:24px;border-radius:14px;box-shadow:0 8px 28px rgba(20,45,70,.07)">
+          <div class="form-grid">
+            <input name="name" type="text" placeholder="Full name" maxlength="100" autocomplete="name" required>
+            <input name="father_name" type="text" placeholder="Father name" maxlength="100" required>
+            <input name="email" type="email" placeholder="Email address (required for approval)" maxlength="254" autocomplete="email" required>
+            <input name="phone" type="tel" placeholder="Pakistani mobile: 03XXXXXXXXX" pattern="03[0-9]{9}" maxlength="11" inputmode="tel" required>
+            <input name="whatsapp" type="tel" placeholder="WhatsApp number (optional)" pattern="(03[0-9]{9}|\+923[0-9]{9})" maxlength="13" inputmode="tel">
+            <input name="dob" type="date" aria-label="Date of birth" required>
+            <select name="gender" required><option value="">Select gender</option><option>Male</option><option>Female</option><option>Other</option></select>
+            <input name="cnic" type="text" placeholder="CNIC (XXXXX-XXXXXXX-X)" maxlength="15" pattern="[0-9]{5}-[0-9]{7}-[0-9]{1}" required>
+            <select name="role" required><option value="">Select professional role</option><option>Surgical Technician</option><option>Registered Nurse (RN)</option><option>Physiotherapist</option><option>Phlebotomist</option><option>Medical Technician</option><option>Healthcare Assistant</option><option>Other</option></select>
+            <input name="qualification" type="text" placeholder="Qualification" maxlength="150" required>
+            <input name="institution" type="text" placeholder="Institute / College" maxlength="150" required>
+            <input name="experience" type="text" placeholder="Experience (e.g. 2 years)" maxlength="100" required>
+            <input name="license_no" type="text" placeholder="Professional licence / registration no. (if applicable)" maxlength="100">
+            <input name="shift" type="text" placeholder="Preferred shift" maxlength="100">
+            <input name="visit_pref" type="text" placeholder="Preferred work location / visit type" maxlength="120">
+            <textarea name="address" placeholder="Current address" maxlength="300" required></textarea>
+            <textarea name="skills" placeholder="Clinical skills and areas of experience" maxlength="1000" required></textarea>
+            <textarea name="cover_letter" placeholder="Brief introduction / cover letter" maxlength="1500"></textarea>
+          </div>
+          <input name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+          <button type="submit" class="btn btn-primary" id="staffApplicationSubmit">Submit Staff Application</button>
+          <p id="staffApplicationStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
   <footer>
     <div class="container">
       <p>© 2026 KhayalSehat. All Rights Reserved.</p>
@@ -784,16 +846,60 @@
         <button type="submit" id="saveNewPasswordButton">Save New Password</button>
       </form>
       <p id="loginStatus" role="status" aria-live="polite"></p>
-      <section id="adminDashboard">
-        <h3>Admin Dashboard</h3>
-        <p id="adminDashboardStatus">Loading booking requests...</p>
-        <div id="adminBookings"></div>
-        <button type="button" class="login-action" id="adminLogout">Sign Out</button>
+      <section id="adminDashboard" aria-label="Khayal Sehat administration">
+        <header class="ks-admin-topbar">
+          <div class="ks-admin-brand"><span class="ks-admin-mark">KS</span><div><strong>Khayal Sehat</strong><small>Administration Portal</small></div></div>
+          <div class="ks-admin-top-actions"><span class="ks-admin-secure">● Secure admin session</span><button type="button" id="adminRefresh" class="ks-admin-quiet">Refresh data</button><button type="button" id="adminLogout" class="ks-admin-logout">Sign out</button></div>
+        </header>
+        <div class="ks-admin-layout">
+          <aside class="ks-admin-sidebar">
+            <div class="ks-admin-side-label">WORKSPACE</div>
+            <button type="button" class="ks-admin-nav active" data-view="overview">▦ <span>Overview</span></button>
+            <button type="button" class="ks-admin-nav" data-view="applications">♙ <span>Staff applications</span><b id="ksPendingAppBadge">0</b></button>
+            <button type="button" class="ks-admin-nav" data-view="staff">♧ <span>Staff directory</span></button>
+            <button type="button" class="ks-admin-nav" data-view="rejected">⊘ <span>Rejected applications</span></button>
+            <button type="button" class="ks-admin-nav" data-view="bookings">▣ <span>Bookings & appointments</span><b id="ksPendingBookingBadge">0</b></button>
+            <div class="ks-admin-sidebar-note"><strong>Privacy & security</strong><p>Passwords are managed by Supabase Auth and are never displayed in this dashboard.</p></div>
+          </aside>
+          <main class="ks-admin-main">
+            <div class="ks-admin-heading"><div><p class="ks-admin-eyebrow">KHAYAL SEHAT / ADMIN</p><h2 id="ksAdminViewTitle">Overview</h2><p id="adminDashboardStatus" role="status">Loading secure dashboard data…</p></div><span class="ks-admin-live"><i></i> Connected</span></div>
+            <div id="ksAdminStats" class="ks-admin-stats"></div>
+            <div id="ksAdminContent" aria-live="polite"></div>
+          </main>
+        </div>
       </section>
     </div>
   </div>
 
   <script>
+    const staffApplicationForm = document.getElementById('staffApplicationForm');
+    if (staffApplicationForm) {
+      staffApplicationForm.addEventListener('submit', async event => {
+        event.preventDefault();
+        const button = document.getElementById('staffApplicationSubmit');
+        const status = document.getElementById('staffApplicationStatus');
+        button.disabled = true;
+        status.textContent = 'Submitting your application securely…';
+        try {
+          const formData = new FormData(staffApplicationForm);
+          const payload = Object.fromEntries(formData.entries());
+          const response = await fetch(SUPABASE_URL + '/functions/v1/staff-application-public', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'apikey': SUPABASE_ANON_KEY },
+            body: JSON.stringify(payload)
+          });
+          const result = await response.json().catch(() => ({}));
+          if (!response.ok || !result.success) throw new Error(result.error || 'Application could not be submitted. Please try again.');
+          staffApplicationForm.reset();
+          status.textContent = 'Your application has been received. Our team will review it and contact you by email if approved.';
+        } catch (error) {
+          status.textContent = error.message || 'Application submission failed.';
+        } finally {
+          button.disabled = false;
+        }
+      });
+    }
+
     const portalMenuToggle = document.getElementById('portalMenuToggle');
     const portalMenu = document.getElementById('portalMenu');
     portalMenuToggle.addEventListener('click', () => {
@@ -936,11 +1042,11 @@
         loginStatus.textContent = errorDescription.replace(/\+/g, ' ');
         return;
       }
-      if (accessToken && recoveryType === 'recovery') {
+      if (accessToken && (recoveryType === 'recovery' || recoveryType === 'invite')) {
         window.recoveryAccessToken = accessToken;
         loginModal.style.display = 'flex';
-        loginTitle.textContent = 'Create a New Password';
-        loginDescription.textContent = 'Choose a new password for your account.';
+        loginTitle.textContent = recoveryType === 'invite' ? 'Set Your Staff Password' : 'Create a New Password';
+        loginDescription.textContent = recoveryType === 'invite' ? 'Your staff application has been approved. Create a password to activate your staff login.' : 'Choose a new password for your account.';
         loginForm.style.display = 'none';
         document.getElementById('passwordRecoveryForm').style.display = 'block';
         loginStatus.textContent = 'Reset link verified. Enter your new password below.';
@@ -965,33 +1071,244 @@
       return data;
     }
 
-    async function loadAdminBookings(accessToken) {
-      const status = document.getElementById('adminDashboardStatus');
-      status.textContent = 'Loading booking requests...';
-      adminBookings.innerHTML = '';
-      const response = await fetch(SUPABASE_URL + '/rest/v1/bookings?select=id,patient_name,phone,service,status,ref_no,created_at,medical_info&order=created_at.desc&limit=50', {
-        headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + accessToken }
+    let adminData = { applications: [], staff: [], bookings: [] };
+    let adminView = 'overview';
+
+    function adminElement(tag, className, value) {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (value !== undefined && value !== null) node.textContent = String(value);
+      return node;
+    }
+    function adminStatus(value) {
+      const node = adminElement('span', 'ks-admin-status ' + String(value || 'pending').toLowerCase().replace(/[^a-z-]/g, ''), value || 'pending');
+      return node;
+    }
+    function adminDetail(label, value) {
+      const wrap = adminElement('div', 'ks-admin-detail');
+      wrap.append(adminElement('small', '', label), adminElement('span', '', value || 'Not provided'));
+      return wrap;
+    }
+    function adminButton(label, action, id, style, disabled) {
+      const button = adminElement('button', 'ks-admin-btn ' + (style || ''), label);
+      button.type = 'button'; button.dataset.action = action; button.dataset.id = id;
+      button.disabled = !!disabled;
+      return button;
+    }
+    function adminPanel(title, content, note) {
+      const panel = adminElement('section', 'ks-admin-panel');
+      const head = adminElement('div', 'ks-admin-panel-head');
+      head.append(adminElement('h3', '', title));
+      if (note) head.append(adminElement('span', 'ks-admin-muted', note));
+      panel.append(head, content);
+      return panel;
+    }
+    function adminRecord(title, meta, status, details, actions) {
+      const card = adminElement('article', 'ks-admin-record');
+      const top = adminElement('div', 'ks-admin-record-top');
+      const left = adminElement('div');
+      left.append(adminElement('strong', '', title), adminElement('div', 'ks-admin-meta', meta));
+      top.append(left, adminStatus(status));
+      card.append(top);
+      if (details) card.append(details);
+      if (actions && actions.children.length) card.append(actions);
+      return card;
+    }
+    function adminEmpty(message) { return adminElement('div', 'ks-admin-empty', message); }
+    function adminStats() {
+      const counts = [
+        ['Pending applications', adminData.applications.filter(x => (x.status || '').toLowerCase() === 'pending').length],
+        ['Verified staff', adminData.staff.filter(x => ['active','approved','verified'].includes((x.status || '').toLowerCase())).length],
+        ['Pending bookings', adminData.bookings.filter(x => (x.status || '').toLowerCase() === 'pending').length],
+        ['Total bookings', adminData.bookings.length]
+      ];
+      const host = document.getElementById('ksAdminStats'); host.replaceChildren();
+      counts.forEach(([label, value]) => {
+        const card = adminElement('div', 'ks-admin-stat');
+        card.append(adminElement('small', '', label), adminElement('strong', '', value), adminElement('em', '', 'Live database count'));
+        host.append(card);
       });
-      const rows = await response.json().catch(() => []);
-      if (!response.ok) throw new Error('Signed in, but booking records could not be loaded. Check administrator access.');
-      if (!Array.isArray(rows) || rows.length === 0) {
-        status.textContent = 'No booking requests were found.';
+      document.getElementById('ksPendingAppBadge').textContent = counts[0][1];
+      document.getElementById('ksPendingBookingBadge').textContent = counts[2][1];
+    }
+    function renderAdminView(view) {
+      adminView = view;
+      const titles = { overview: 'Overview', applications: 'Staff applications', staff: 'Staff directory', rejected: 'Rejected applications', bookings: 'Bookings & appointments' };
+      document.getElementById('ksAdminViewTitle').textContent = titles[view] || 'Overview';
+      document.querySelectorAll('.ks-admin-nav').forEach(btn => btn.classList.toggle('active', btn.dataset.view === view));
+      const host = document.getElementById('ksAdminContent'); host.replaceChildren();
+      adminStats();
+
+      if (view === 'overview') {
+        const summary = adminElement('div', 'ks-admin-list');
+        const appCount = adminData.applications.filter(x => (x.status || '').toLowerCase() === 'pending').length;
+        const bookCount = adminData.bookings.filter(x => (x.status || '').toLowerCase() === 'pending').length;
+        const appPanel = adminPanel('Staff applications awaiting review', adminElement('div', 'ks-admin-muted', appCount + ' application(s) need administrator review.'));
+        const bookPanel = adminPanel('Booking requests awaiting confirmation', adminElement('div', 'ks-admin-muted', bookCount + ' booking(s) are waiting for confirmation.'));
+        const quick = adminElement('div', 'ks-admin-actions');
+        quick.append(adminButton('Review applications', 'navigate', 'applications', 'primary'), adminButton('Review bookings', 'navigate', 'bookings', ''));
+        const quickPanel = adminPanel('Quick actions', quick, 'Administration');
+        summary.append(appPanel, bookPanel, quickPanel);
+        host.append(summary);
         return;
       }
-      status.textContent = 'Showing the latest ' + rows.length + ' booking request(s).';
-      rows.forEach(row => {
-        const item = document.createElement('article');
-        item.className = 'admin-booking';
-        const heading = document.createElement('strong');
-        heading.textContent = (row.patient_name || 'Patient') + ' — ' + (row.service || 'Service not specified');
-        const details = document.createElement('small');
-        details.textContent = 'Phone: ' + (row.phone || 'Not provided') + ' | Status: ' + (row.status || 'New') + (row.ref_no ? ' | Ref: ' + row.ref_no : '');
-        const concern = document.createElement('p');
-        concern.textContent = row.medical_info || 'No medical concern provided.';
-        item.append(heading, details, concern);
-        adminBookings.appendChild(item);
-      });
+
+      const toolbar = adminElement('div', 'ks-admin-toolbar');
+      const search = adminElement('input', 'ks-admin-search');
+      search.type = 'search'; search.placeholder = view === 'applications' ? 'Search name, phone, email or role' : view === 'staff' ? 'Search staff name, phone or role' : 'Search patient, phone, service or reference';
+      search.setAttribute('aria-label', 'Search records');
+      toolbar.append(search); host.append(toolbar);
+      const list = adminElement('div', 'ks-admin-list'); host.append(list);
+
+      const renderList = (term) => {
+        list.replaceChildren();
+        const q = (term || '').trim().toLowerCase();
+        if (view === 'applications') {
+          const rows = adminData.applications.filter(x => !q || [x.name,x.phone,x.email,x.role,x.status].some(v => String(v || '').toLowerCase().includes(q)));
+          if (!rows.length) { list.append(adminEmpty('No staff applications match this search.')); return; }
+          rows.forEach(row => {
+            const detail = adminElement('div', 'ks-admin-details');
+            detail.append(adminDetail('Father name',row.father_name),adminDetail('Phone',row.phone),adminDetail('Email',row.email),adminDetail('Qualification',row.qualification),adminDetail('Experience',row.experience),adminDetail('Institution',row.institution),adminDetail('Licence number',row.license_no),adminDetail('CNIC',row.cnic),adminDetail('Gender / DOB',[row.gender,row.dob].filter(Boolean).join(' / ')),adminDetail('Preferred shift',row.shift),adminDetail('Visit preference',row.visit_pref),adminDetail('Skills',row.skills),adminDetail('Address',row.address),adminDetail('Cover letter',row.cover_letter));
+            const actions = adminElement('div','ks-admin-actions');
+            if (['pending','rejected'].includes((row.status || '').toLowerCase())) {
+              const validEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(row.email || ''));
+              if ((row.status || '').toLowerCase() === 'pending') actions.append(adminButton('Approve & send invite','approve-application',row.id,'primary',!validEmail),adminButton('Reject application','reject-application',row.id,'danger'),adminButton('Correct email','edit-application-email',row.id,''));
+              else actions.append(adminButton('Restore to pending review','restore-application',row.id,'primary'));
+              if (!validEmail) actions.append(adminElement('span','ks-admin-muted','A valid email address is required before approval.'));
+            }
+            list.append(adminRecord(row.name || 'Unnamed applicant',(row.role || 'Role not specified')+' · Applied '+(row.created_at ? new Date(row.created_at).toLocaleDateString() : 'date unavailable'),row.status,detail,actions));
+          });
+        } else if (view === 'rejected') {
+          const rows = adminData.applications.filter(x => (x.status || '').toLowerCase() === 'rejected' && (!q || [x.name,x.phone,x.email,x.role].some(v => String(v || '').toLowerCase().includes(q))));
+          if (!rows.length) { list.append(adminEmpty('No rejected applications match this search.')); return; }
+          rows.forEach(row => {
+            const detail = adminElement('div','ks-admin-details');
+            detail.append(adminDetail('Phone',row.phone),adminDetail('Email',row.email),adminDetail('Role',row.role),adminDetail('Qualification',row.qualification),adminDetail('Experience',row.experience),adminDetail('CNIC',row.cnic));
+            const actions = adminElement('div','ks-admin-actions');
+            actions.append(adminButton('Restore to pending review','restore-application',row.id,'primary'));
+            list.append(adminRecord(row.name || 'Unnamed applicant',(row.phone || 'No phone')+' · '+(row.created_at ? new Date(row.created_at).toLocaleDateString() : ''),row.status,detail,actions));
+          });
+      } else if (view === 'staff') {
+          const rows = adminData.staff.filter(x => !q || [x.name,x.phone,x.role,x.status].some(v => String(v || '').toLowerCase().includes(q)));
+          if (!rows.length) { list.append(adminEmpty('No staff accounts match this search.')); return; }
+          rows.forEach(row => {
+            const detail = adminElement('div','ks-admin-details');
+            detail.append(adminDetail('Phone',row.phone),adminDetail('Role',row.role),adminDetail('Application ID',row.app_id),adminDetail('Account created',row.created_at ? new Date(row.created_at).toLocaleDateString() : 'Not available'));
+            list.append(adminRecord(row.name || 'Unnamed staff member','Staff account · '+(row.app_id ? 'Linked application' : 'No linked application'),row.status,detail,null));
+          });
+        } else {
+          const rows = adminData.bookings.filter(x => !q || [x.patient_name,x.phone,x.service,x.ref_no,x.status].some(v => String(v || '').toLowerCase().includes(q)));
+          if (!rows.length) { list.append(adminEmpty('No bookings match this search.')); return; }
+          rows.forEach(row => {
+            const detail = adminElement('div','ks-admin-details');
+            detail.append(adminDetail('Phone',row.phone),adminDetail('Age / gender',[row.age,row.gender].filter(Boolean).join(' / ')),adminDetail('Requested date / time',[row.booking_date,row.booking_time].filter(Boolean).join(' · ')),adminDetail('Address',row.address),adminDetail('Visit type',row.visit_type),adminDetail('Staff type',row.staff_type),adminDetail('Medical concern',row.medical_info),adminDetail('Notes',row.notes),adminDetail('Reference',row.ref_no));
+            const actions = adminElement('div','ks-admin-actions');
+            const current = (row.status || 'pending').toLowerCase();
+            if (current !== 'confirmed') actions.append(adminButton('Confirm booking','booking-status',row.id,'primary',current === 'cancelled'));
+            if (current !== 'completed') actions.append(adminButton('Mark completed','booking-status',row.id,'',current === 'cancelled'));
+            if (current !== 'cancelled') actions.append(adminButton('Cancel booking','booking-status',row.id,'danger',current === 'completed'));
+            list.append(adminRecord((row.patient_name || 'Patient')+' — '+(row.service || 'Service not specified'),(row.phone || 'No phone')+' · '+(row.created_at ? new Date(row.created_at).toLocaleString() : 'Date unavailable'),row.status,detail,actions));
+            actions.querySelectorAll('[data-action="booking-status"]').forEach(btn => {
+              btn.dataset.nextStatus = btn.textContent === 'Confirm booking' ? 'confirmed' : btn.textContent === 'Mark completed' ? 'completed' : 'cancelled';
+            });
+          });
+        }
+      };
+      renderList('');
+      search.addEventListener('input', () => renderList(search.value));
     }
+
+    async function loadAdminDashboard(accessToken) {
+      const status = document.getElementById('adminDashboardStatus');
+      status.textContent = 'Loading staff and booking records…';
+      const headers = { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + accessToken };
+      const requests = [
+        fetch(SUPABASE_URL + '/rest/v1/staff_applications?select=id,created_at,name,father_name,dob,gender,phone,whatsapp,address,cnic,role,experience,qualification,institution,license_no,skills,shift,visit_pref,cover_letter,status,email,profile_pic&order=created_at.desc&limit=100', { headers }),
+        fetch(SUPABASE_URL + '/rest/v1/staff_users?select=id,created_at,name,phone,role,status,app_id&order=created_at.desc&limit=100', { headers }),
+        fetch(SUPABASE_URL + '/rest/v1/bookings?select=id,created_at,patient_name,phone,age,gender,address,medical_info,service,staff_type,visit_type,booking_date,booking_time,notes,status,ref_no&order=created_at.desc&limit=100', { headers })
+      ];
+      const responses = await Promise.all(requests);
+      const names = ['staff applications','staff directory','bookings'];
+      const parsed = await Promise.all(responses.map(r => r.json().catch(() => [])));
+      const failed = responses.findIndex(r => !r.ok);
+      if (failed !== -1) throw new Error('Could not load '+names[failed]+'. Check administrator access and table permissions.');
+      adminData = { applications: parsed[0], staff: parsed[1], bookings: parsed[2] };
+      status.textContent = 'Data refreshed just now · '+adminData.applications.length+' applications · '+adminData.staff.length+' staff accounts · '+adminData.bookings.length+' bookings';
+      renderAdminView(adminView);
+    }
+
+    async function updateAdminRow(table, id, values, accessToken, extraFilter) {
+      const filter = 'id=eq.' + encodeURIComponent(id) + (extraFilter || '');
+      const response = await fetch(SUPABASE_URL + '/rest/v1/' + table + '?' + filter, {
+        method: 'PATCH',
+        headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + accessToken, 'Content-Type': 'application/json', 'Prefer': 'return=representation' },
+        body: JSON.stringify(values)
+      });
+      const rows = await response.json().catch(() => []);
+      if (!response.ok || !Array.isArray(rows) || !rows.length) throw new Error('The update was not saved. Check permissions and current record status.');
+      return rows[0];
+    }
+
+    document.getElementById('ksAdminContent').addEventListener('click', async event => {
+      const button = event.target.closest('button[data-action]');
+      if (!button) return;
+      const action = button.dataset.action, id = button.dataset.id;
+      if (action === 'navigate') { renderAdminView(id); return; }
+      if (!activeAuthSession || !activeAuthSession.access_token) return;
+      button.disabled = true;
+      const accessToken = activeAuthSession.access_token;
+      try {
+        if (action === 'approve-application') {
+          const response = await fetch(SUPABASE_URL + '/functions/v1/admin-staff-auth', {
+            method: 'POST', headers: { 'Content-Type': 'application/json', 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + accessToken },
+            body: JSON.stringify({ action: 'approve_staff', application_id: id })
+          });
+          const result = await response.json().catch(() => ({}));
+          if (!response.ok || !result.success) throw new Error(result.error || 'Staff invitation could not be sent.');
+          document.getElementById('adminDashboardStatus').textContent = 'Staff invitation sent to '+result.email+'.';
+        } else if (action === 'reject-application') {
+          if (!window.confirm('Reject this staff application?')) { button.disabled = false; return; }
+          await updateAdminRow('staff_applications',id,{status:'rejected'},accessToken,'&status=eq.pending');
+          document.getElementById('adminDashboardStatus').textContent = 'Application rejected.';
+        } else if (action === 'edit-application-email') {
+          const row = adminData.applications.find(x => x.id === id);
+          const email = window.prompt('Enter the applicant’s correct email address:', row && row.email ? row.email : '');
+          if (email === null) { button.disabled = false; return; }
+          const clean = email.trim().toLowerCase();
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(clean)) throw new Error('Enter a valid email address before saving.');
+          await updateAdminRow('staff_applications',id,{email:clean},accessToken);
+          document.getElementById('adminDashboardStatus').textContent = 'Applicant email updated.';
+        } else if (action === 'staff-toggle') {
+          const row = adminData.staff.find(x => x.id === id);
+          if (!row || !row.app_id) throw new Error('This legacy staff record has no linked application. Manual account review is required.');
+          const nextStatus = (row.status || '').toLowerCase() === 'active' ? 'suspended' : 'active';
+          const response = await fetch(SUPABASE_URL + '/functions/v1/admin-staff-auth', { method:'POST', headers:{'Content-Type':'application/json','apikey':SUPABASE_ANON_KEY,'Authorization':'Bearer '+accessToken}, body:JSON.stringify({action:'set_staff_status',application_id:row.app_id,status:nextStatus}) });
+          const result = await response.json().catch(() => ({}));
+          if (!response.ok || !result.success) throw new Error(result.error || 'Staff status update failed.');
+          document.getElementById('adminDashboardStatus').textContent = 'Staff account '+nextStatus+'.';
+        } else if (action === 'restore-application') {
+          await updateAdminRow('staff_applications',id,{status:'pending'},accessToken,'&status=eq.rejected');
+          document.getElementById('adminDashboardStatus').textContent = 'Application restored to pending review.';
+        } else if (action === 'booking-status') {
+          const nextStatus = button.dataset.nextStatus;
+          const row = adminData.bookings.find(x => x.id === id);
+          if (!row || !window.confirm('Change booking status to '+nextStatus+'?')) { button.disabled = false; return; }
+          await updateAdminRow('bookings',id,{status:nextStatus},accessToken,'&status=eq.'+encodeURIComponent(row.status || 'pending'));
+          document.getElementById('adminDashboardStatus').textContent = 'Booking status updated to '+nextStatus+'.';
+        }
+        await loadAdminDashboard(accessToken);
+      } catch (error) {
+        document.getElementById('adminDashboardStatus').textContent = error.message || 'Action failed. Please try again.';
+        button.disabled = false;
+      }
+    });
+
+    document.querySelectorAll('.ks-admin-nav').forEach(button => button.addEventListener('click', () => renderAdminView(button.dataset.view)));
+    document.getElementById('adminRefresh').addEventListener('click', async () => {
+      if (!activeAuthSession) return;
+      try { await loadAdminDashboard(activeAuthSession.access_token); }
+      catch (error) { document.getElementById('adminDashboardStatus').textContent = error.message; }
+    });
 
     loginForm.addEventListener('submit', async event => {
       event.preventDefault();
@@ -1026,7 +1343,7 @@
           loginForm.style.display = 'none';
           adminDashboard.style.display = 'block';
           loginStatus.textContent = 'Administrator signed in.';
-          await loadAdminBookings(session.access_token);
+          await loadAdminDashboard(session.access_token);
         } else {
           loginStatus.textContent = 'Staff sign-in successful. The staff workspace is not yet available; contact the administrator for access.';
         }
