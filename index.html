@@ -92,6 +92,9 @@
     .password-field .password-visibility{ position:absolute; right:8px; top:15px; }
     #passwordRecoveryForm .password-visibility{ margin:0 0 8px; }
     .forgot-password{ display:block; margin:8px 0 0 auto; padding:4px 0; border:0; background:transparent; color:#2563eb; cursor:pointer; font-size:14px; }
+    .staff-create-account{ display:block; width:100%; margin:14px 0 0; padding:11px 14px; border:1px solid #0b8798; border-radius:9px; background:#effbfc; color:#087f91; font:inherit; font-weight:700; cursor:pointer; }
+    .staff-create-account:hover{ background:#e0f5f7; }
+    .staff-create-account-note{ margin:7px 0 0; color:#64748b; font-size:12px; line-height:1.5; text-align:center; }
     #adminDashboard{ display:none; margin-top:18px; }
     #adminBookings{ max-height:320px; overflow:auto; }
     .admin-booking{ border:1px solid #e2e8f0; border-radius:10px; padding:12px; margin:10px 0; }
@@ -837,6 +840,8 @@
         </div>
         <button type="submit" id="accountLoginSubmit">Sign In</button>
         <button type="button" id="forgotPasswordButton" class="forgot-password">Forgot password?</button>
+        <button type="button" id="staffCreateAccountButton" class="staff-create-account" style="display:none">Create Account</button>
+        <p id="staffCreateAccountNote" class="staff-create-account-note" style="display:none">New staff members must submit an application. Accounts are activated only after administrator approval.</p>
       </form>
       <form id="passwordRecoveryForm" style="display:none">
         <input id="recoveryNewPassword" type="password" placeholder="New password (at least 8 characters)" minlength="8" autocomplete="new-password" required>
@@ -929,6 +934,9 @@
       portalMenu.classList.remove('open');
       portalMenuToggle.setAttribute('aria-expanded', 'false');
       loginForm.style.display = portal === 'patient' ? 'none' : 'block';
+      document.getElementById('staffCreateAccountButton').style.display = portal === 'staff' ? 'block' : 'none';
+      document.getElementById('staffCreateAccountNote').style.display = portal === 'staff' ? 'block' : 'none';
+      document.getElementById('passwordRecoveryForm').style.display = 'none';
       adminDashboard.style.display = 'none';
       loginStatus.textContent = '';
       if (portal === 'patient') {
@@ -949,6 +957,15 @@
     });
     document.getElementById('closeLoginModal').addEventListener('click', () => {
       loginModal.style.display = 'none';
+    });
+    document.getElementById('staffCreateAccountButton').addEventListener('click', () => {
+      loginModal.style.display = 'none';
+      const applicationSection = document.getElementById('join-team');
+      if (applicationSection) {
+        applicationSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        const firstField = applicationSection.querySelector('input[name="name"]');
+        if (firstField) firstField.focus({ preventScroll: true });
+      }
     });
     loginModal.addEventListener('click', event => {
       if (event.target === loginModal) loginModal.style.display = 'none';
