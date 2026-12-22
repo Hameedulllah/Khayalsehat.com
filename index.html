@@ -94,6 +94,8 @@
     .forgot-password{ display:block; margin:8px 0 0 auto; padding:4px 0; border:0; background:transparent; color:#2563eb; cursor:pointer; font-size:14px; }
     .staff-create-account{ display:block; width:100%; margin:14px 0 0; padding:11px 14px; border:1px solid #0b8798; border-radius:9px; background:#effbfc; color:#087f91; font:inherit; font-weight:700; cursor:pointer; }
     .staff-create-account:hover{ background:#e0f5f7; }
+    #staffFirstSetupButton{ margin-top:10px; background:#fff; border-color:#2563eb; color:#1d4ed8; }
+    #staffFirstSetupButton:hover{ background:#eff6ff; }
     .staff-create-account-note{ margin:7px 0 0; color:#64748b; font-size:12px; line-height:1.5; text-align:center; }
     #adminDashboard{ display:none; margin-top:18px; }
     #adminBookings{ max-height:320px; overflow:auto; }
@@ -840,6 +842,8 @@
         </div>
         <button type="submit" id="accountLoginSubmit">Sign In</button>
         <button type="button" id="forgotPasswordButton" class="forgot-password">Forgot password?</button>
+        <button type="button" id="staffFirstSetupButton" class="staff-create-account" style="display:none">First-time staff? Set your password</button>
+        <p id="staffFirstSetupNote" class="staff-create-account-note" style="display:none">Available only after your staff application has been approved and an account invitation has been issued.</p>
         <button type="button" id="staffCreateAccountButton" class="staff-create-account" style="display:none">Create Account</button>
         <p id="staffCreateAccountNote" class="staff-create-account-note" style="display:none">New staff members must submit an application. Accounts are activated only after administrator approval.</p>
       </form>
@@ -936,6 +940,8 @@
       loginForm.style.display = portal === 'patient' ? 'none' : 'block';
       document.getElementById('staffCreateAccountButton').style.display = portal === 'staff' ? 'block' : 'none';
       document.getElementById('staffCreateAccountNote').style.display = portal === 'staff' ? 'block' : 'none';
+      document.getElementById('staffFirstSetupButton').style.display = portal === 'staff' ? 'block' : 'none';
+      document.getElementById('staffFirstSetupNote').style.display = portal === 'staff' ? 'block' : 'none';
       document.getElementById('passwordRecoveryForm').style.display = 'none';
       adminDashboard.style.display = 'none';
       loginStatus.textContent = '';
@@ -958,6 +964,29 @@
     document.getElementById('closeLoginModal').addEventListener('click', () => {
       loginModal.style.display = 'none';
     });
+    document.getElementById('staffFirstSetupButton').addEventListener('click', async () => {
+      const email = document.getElementById('accountEmail').value.trim().toLowerCase();
+      if (!email) {
+        loginStatus.textContent = 'Enter the email address used in your approved staff application first.';
+        document.getElementById('accountEmail').focus();
+        return;
+      }
+      const button = document.getElementById('staffFirstSetupButton');
+      button.disabled = true;
+      loginStatus.textContent = 'Requesting your secure staff password-setup email...';
+      try {
+        const redirectTo = encodeURIComponent(window.location.origin + window.location.pathname + '?auth=recovery');
+        await authRequest('/auth/v1/recover?redirect_to=' + redirectTo, {
+          method: 'POST', body: JSON.stringify({ email })
+        });
+        loginStatus.textContent = 'If an approved staff account exists for this email, a secure password-setup link will be sent. Check your inbox and spam folder.';
+      } catch (error) {
+        loginStatus.textContent = error.message || 'Could not request the password-setup email. Please try again.';
+      } finally {
+        button.disabled = false;
+      }
+    });
+
     document.getElementById('staffCreateAccountButton').addEventListener('click', () => {
       loginModal.style.display = 'none';
       const applicationSection = document.getElementById('join-team');
